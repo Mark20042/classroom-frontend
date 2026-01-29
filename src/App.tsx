@@ -66,7 +66,7 @@ function App() {
 
                   <Route path="/subjects">
                     <Route index element={<SubjectsList />} />
-                    <Route index element={<SubjectsCreate />} />
+                    <Route path="create" element={<SubjectsCreate />} />
                   </Route>
                 </Route>
               </Routes>
